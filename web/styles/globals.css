@@ -1,0 +1,190 @@
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  margin: 0;
+  background-color: #f5f6fa;
+  color: #222;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+.send-btn {
+  background: linear-gradient(135deg, #544ae5 0%, #36b87b 100%);
+  color: #fff;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 18px;
+  font-size: 1.1rem;
+  transition: box-shadow 0.2s;
+  box-shadow: 0 2px 9px rgba(54,184,123,0.1);
+}
+.send-btn:hover, .send-btn:focus {
+  box-shadow: 0 4px 14px rgba(54,184,123,0.28) !important;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input, button {
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  padding: 8px;
+  font-size: 1rem;
+  outline: none;
+}
+
+input:focus, button:focus {
+  border-color: #514ae5;
+  box-shadow: 0 0 8px #514ae5aa;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0 0 16px 0;
+}
+.auth { /* Already in your CSS, but you can upgrade as follows: */ 
+  max-width: 370px;
+  margin: 80px auto;
+  padding: 32px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e7eafc 100%);
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(81, 74, 229, 0.11);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.auth-title {
+  font-size: 1.8rem;
+  color: #514ae5;
+  font-weight: 700;
+  margin-bottom: 28px;
+  letter-spacing: 0.4px;
+}
+.auth-input {
+  width: 100%;
+  margin: 12px 0 16px 0;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1.5px solid #ececec;
+  font-size: 1.08rem;
+  background: #fff;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+.auth-input:focus {
+  border-color: #514ae5;
+  box-shadow: 0 0 10px #514ae580;
+}
+.pw-toggle {
+  position: absolute;
+  right: 10px;
+  top: 14px;
+  cursor: pointer;
+  user-select: none;
+  font-size: 1.2rem;
+}
+.auth-btn {
+  width: 100%;
+  background: #514ae5;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 15px 0;
+  font-weight: 600;
+  font-size: 1.12rem;
+  margin-top: 18px;
+  cursor: pointer;
+  box-shadow: 0 3px 14px rgba(81,74,229,0.13);
+  transition: background 0.2s;
+}
+.auth-btn:hover, .auth-btn:focus {
+  background: #3932ad;
+}
+.auth-divider {
+  width: 80%;
+  text-align: center;
+  margin: 18px auto 10px auto;
+  color: #aaa;
+  position: relative;
+  font-size: 15px;
+}
+.auth-divider span {
+  background: #fff;
+  padding: 2px 14px;
+  position: relative;
+  z-index: 1;
+}
+.auth-divider:before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  border-top: 1px solid #eee;
+  z-index: 0;
+}
+.auth-alt-link {
+  margin-top: 8px;
+  font-size: 1rem;
+  color: #514ae5;
+  text-align: center;
+  text-decoration: underline;
+  transition: color 0.2s;
+}
+.auth-alt-link:hover {
+  color: #3932ad;
+}
+.auth-error {
+  width: 100%;
+  background: #ffe5e5;
+  color: #b8001a;
+  padding: 9px 13px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+
+
+.main-home {
+  max-width: 350px;
+  margin: 80px auto;
+  background: white;
+  padding: 40px 32px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.main-home button {
+  margin: 12px;
+  padding: 12px 20px;
+  border: none;
+  background-color: #514ae5;
+  color: white;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.spinner {
+  margin: 24px 0;
+  text-align: center;
+  font-size: 1.2rem;
+  color: #514ae5;
+}
+
+.qr-login {
+  max-width: 400px;
+  margin: 60px auto;
+  text-align: center;
+  background: white;
+  padding: 32px 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.qr-login img {
+  max-width: 320px;
+  margin: 16px 0;
+}
